@@ -1,0 +1,21 @@
+version: '3.9'
+
+# Faqat PostgreSQL — local development uchun
+# Ishlatish: docker-compose -f docker-compose.dev.yml up -d
+
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: dtm_db_dev
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB:       dtm_db
+      POSTGRES_USER:     dtm_user
+      POSTGRES_PASSWORD: dtm_password
+    volumes:
+      - postgres_dev_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+volumes:
+  postgres_dev_data:
