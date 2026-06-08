@@ -1,0 +1,172 @@
+[
+  {
+    "model": "subjects.subject",
+    "pk": 1,
+    "fields": {
+      "name": "Ona tili va adabiyot",
+      "name_uz": "Ona tili va adabiyot",
+      "name_ru": "Родной язык и литература",
+      "code": "ONA_TILI",
+      "subject_type": "mandatory",
+      "icon": "📖",
+      "color": "#10B981",
+      "description": "O'zbek tili grammatikasi, imlo, sintaksis va adabiyot asarlari",
+      "is_active": true,
+      "order": 1,
+      "total_questions": 0
+    }
+  },
+  {
+    "model": "subjects.subject",
+    "pk": 2,
+    "fields": {
+      "name": "Matematika",
+      "name_uz": "Matematika",
+      "name_ru": "Математика",
+      "code": "MATEMATIKA",
+      "subject_type": "mandatory",
+      "icon": "🔢",
+      "color": "#3B82F6",
+      "description": "Algebra, geometriya, trigonometriya va analitik geometriya",
+      "is_active": true,
+      "order": 2,
+      "total_questions": 0
+    }
+  },
+  {
+    "model": "subjects.subject",
+    "pk": 3,
+    "fields": {
+      "name": "O'zbekiston tarixi",
+      "name_uz": "O'zbekiston tarixi",
+      "name_ru": "История Узбекистана",
+      "code": "TARIX",
+      "subject_type": "mandatory",
+      "icon": "🏛️",
+      "color": "#F59E0B",
+      "description": "O'zbekiston tarixi qadimdan bugungi kungacha",
+      "is_active": true,
+      "order": 3,
+      "total_questions": 0
+    }
+  },
+  {
+    "model": "subjects.subject",
+    "pk": 4,
+    "fields": {
+      "name": "Fizika",
+      "name_uz": "Fizika",
+      "name_ru": "Физика",
+      "code": "FIZIKA",
+      "subject_type": "main",
+      "icon": "⚡",
+      "color": "#8B5CF6",
+      "description": "Mexanika, termodinamika, elektrodinamika, optika va kvant fizikasi",
+      "is_active": true,
+      "order": 4,
+      "total_questions": 0
+    }
+  },
+  {
+    "model": "subjects.subject",
+    "pk": 5,
+    "fields": {
+      "name": "Kimyo",
+      "name_uz": "Kimyo",
+      "name_ru": "Химия",
+      "code": "KIMYO",
+      "subject_type": "main",
+      "icon": "🧪",
+      "color": "#EC4899",
+      "description": "Umumiy kimyo, organik kimyo va anorganik kimyo",
+      "is_active": true,
+      "order": 5,
+      "total_questions": 0
+    }
+  },
+  {
+    "model": "subjects.subject",
+    "pk": 6,
+    "fields": {
+      "name": "Biologiya",
+      "name_uz": "Biologiya",
+      "name_ru": "Биология",
+      "code": "BIOLOGIYA",
+      "subject_type": "main",
+      "icon": "🌿",
+      "color": "#059669",
+      "description": "Botanika, zoologiya, inson anatomiyasi va genetika",
+      "is_active": true,
+      "order": 6,
+      "total_questions": 0
+    }
+  },
+  {
+    "model": "subjects.subject",
+    "pk": 7,
+    "fields": {
+      "name": "Geografiya",
+      "name_uz": "Geografiya",
+      "name_ru": "География",
+      "code": "GEOGRAFIYA",
+      "subject_type": "main",
+      "icon": "🌍",
+      "color": "#0EA5E9",
+      "description": "Fizik geografiya, iqtisodiy geografiya va kartografiya",
+      "is_active": true,
+      "order": 7,
+      "total_questions": 0
+    }
+  },
+  {
+    "model": "subjects.subject",
+    "pk": 8,
+    "fields": {
+      "name": "Ingliz tili",
+      "name_uz": "Ingliz tili",
+      "name_ru": "Английский язык",
+      "code": "INGLIZ",
+      "subject_type": "main",
+      "icon": "🇬🇧",
+      "color": "#1D4ED8",
+      "description": "Grammatika, leksika, reading va listening",
+      "is_active": true,
+      "order": 8,
+      "total_questions": 0
+    }
+  },
+  {
+    "model": "subjects.subject",
+    "pk": 9,
+    "fields": {
+      "name": "Informatika",
+      "name_uz": "Informatika",
+      "name_ru": "Информатика",
+      "code": "INFORMATIKA",
+      "subject_type": "main",
+      "icon": "💻",
+      "color": "#7C3AED",
+      "description": "Algoritm, dasturlash asoslari, ma'lumotlar bazasi",
+      "is_active": true,
+      "order": 9,
+      "total_questions": 0
+    }
+  },
+  {
+    "model": "subjects.subject",
+    "pk": 10,
+    "fields": {
+      "name": "Adabiyot",
+      "name_uz": "Adabiyot",
+      "name_ru": "Литература",
+      "code": "ADABIYOT",
+      "subject_type": "main",
+      "icon": "📚",
+      "color": "#D97706",
+      "description": "Jahon adabiyoti va o'zbek mumtoz adabiyoti",
+      "is_active": true,
+      "order": 10,
+      "total_questions": 0
+    }
+  }
+]

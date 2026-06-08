@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply font-sans text-gray-900 bg-gray-50;
+  }
+
+  ::-webkit-scrollbar {
+    @apply w-1.5;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-200 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-300;
+  }
+}
+
+@layer components {
+  .page-title {
+    @apply text-2xl sm:text-3xl font-bold text-gray-900;
+  }
+  .section-title {
+    @apply text-lg font-semibold text-gray-900;
+  }
+  .text-muted {
+    @apply text-sm text-gray-500;
+  }
+  .divider {
+    @apply border-t border-gray-100 my-4;
+  }
+  /* Test sahifasida option tugmasi */
+  .option-btn {
+    @apply w-full text-left px-4 py-3 rounded-xl border transition-all duration-150;
+    @apply hover:border-primary-300 hover:bg-primary-50;
+  }
+  .option-btn.selected {
+    @apply border-primary-500 bg-primary-50 ring-2 ring-primary-200;
+  }
+  .option-btn.correct {
+    @apply border-green-500 bg-green-50 ring-2 ring-green-200;
+  }
+  .option-btn.incorrect {
+    @apply border-red-400 bg-red-50 ring-2 ring-red-200;
+  }
+}
